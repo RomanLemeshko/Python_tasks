@@ -13,6 +13,7 @@ copy_matrix = copy.copy(matrix)
 matrix[0][0] = 1
 print(matrix) # [[1, 0], [0, 0]]
 print(copy_matrix) # [[1, 0], [0, 0]]
+
 deep_copy_matrix = copy.deepcopy(matrix)
 matrix[1][1] = 1
 print(matrix) # [[1, 0], [0, 1]]
